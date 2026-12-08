@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#F4F5F2"/>
+  <ellipse cx="200" cy="342" rx="112" ry="15" fill="#E3E6DF"/>
+  <defs>
+    <clipPath id="knitShape">
+      <path d="M148 86 C172 98, 228 98, 252 86 L342 152 L316 218 L278 192 L278 316 C278 323, 272 328, 265 328 L135 328 C128 328, 122 323, 122 316 L122 192 L84 218 L58 152 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Striped Knit Pullover -->
+  <g clip-path="url(#knitShape)">
+    <rect x="40" y="70" width="320" height="270" fill="#F7F3EA"/>
+    <rect x="40" y="118" width="320" height="16" fill="#2F3B33"/>
+    <rect x="40" y="156" width="320" height="16" fill="#2F3B33"/>
+    <rect x="40" y="194" width="320" height="16" fill="#2F3B33"/>
+    <rect x="40" y="232" width="320" height="16" fill="#2F3B33"/>
+    <rect x="40" y="270" width="320" height="16" fill="#2F3B33"/>
+    <rect x="40" y="308" width="320" height="20" fill="#2F3B33"/>
+  </g>
+  <path d="M148 86 C172 98, 228 98, 252 86 L342 152 L316 218 L278 192 L278 316 C278 323, 272 328, 265 328 L135 328 C128 328, 122 323, 122 316 L122 192 L84 218 L58 152 Z" stroke="#2F3B33" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Ribbed Collar -->
+  <path d="M148 86 C170 112, 230 112, 252 86 C235 76, 165 76, 148 86 Z" fill="#2F3B33"/>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#F4F5F2"/>
+  <ellipse cx="200" cy="346" rx="115" ry="15" fill="#E3E6DF"/>
+  <!-- Hood Back & Front -->
+  <path d="M148 95 C148 56, 252 56, 252 95 C252 115, 232 128, 200 128 C168 128, 148 115, 148 95 Z" fill="#D5CEC2" stroke="#B6AEA1" stroke-width="3"/>
+  <path d="M164 98 C176 74, 224 74, 236 98" stroke="#B6AEA1" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Zip Hoodie Body & Drop-Shoulder Sleeves -->
+  <path d="M146 106 L64 166 L82 260 L122 254 L120 318 C120 326, 126 332, 134 332 L266 332 C274 332, 280 326, 280 318 L278 254 L318 260 L336 166 L254 106 Z" fill="#EAE4DA" stroke="#B6AEA1" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Metal Zipper -->
+  <line x1="200" y1="126" x2="200" y2="332" stroke="#938B7E" stroke-width="3.5" stroke-dasharray="5 3"/>
+  <rect x="195" y="138" width="10" height="16" rx="3" fill="#7D7569"/>
+  <!-- Drawstrings -->
+  <path d="M186 122 L182 174" stroke="#B6AEA1" stroke-width="3" stroke-linecap="round"/>
+  <path d="M214 122 L218 174" stroke="#B6AEA1" stroke-width="3" stroke-linecap="round"/>
+  <!-- Split Kangaroo Pockets -->
+  <path d="M138 238 L188 238 L188 298 L134 298 Z" fill="#E0D9CD" stroke="#B6AEA1" stroke-width="2"/>
+  <path d="M212 238 L262 238 L266 298 L212 298 Z" fill="#E0D9CD" stroke="#B6AEA1" stroke-width="2"/>
+  <!-- Ribbed Hem -->
+  <rect x="120" y="308" width="160" height="24" rx="4" fill="#DED7CA" stroke="#B6AEA1" stroke-width="2.5"/>
+</svg>

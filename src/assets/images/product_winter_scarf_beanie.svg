@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#F4F5F2"/>
+  <ellipse cx="200" cy="344" rx="115" ry="15" fill="#E3E6DF"/>
+  <!-- Folded Cozy Ribbed Scarf -->
+  <rect x="88" y="182" width="128" height="142" rx="18" fill="#8EA889" stroke="#6E8969" stroke-width="3"/>
+  <rect x="112" y="164" width="128" height="122" rx="18" fill="#A5C09F" stroke="#6E8969" stroke-width="3"/>
+  <path d="M104 324 V340 M122 324 V340 M140 324 V340 M158 324 V340 M176 324 V340 M194 324 V340" stroke="#6E8969" stroke-width="3" stroke-linecap="round"/>
+  <!-- Ribbed Beanie Hat -->
+  <path d="M210 174 C210 108, 326 108, 326 174 L326 218 L210 218 Z" fill="#EFEBE2" stroke="#B7B0A2" stroke-width="3"/>
+  <circle cx="268" cy="108" r="18" fill="#E2DDD2" stroke="#B7B0A2" stroke-width="2.5"/>
+  <rect x="204" y="204" width="128" height="36" rx="10" fill="#E5E0D5" stroke="#B7B0A2" stroke-width="3"/>
+  <path d="M228 204 V240 M248 204 V240 M268 204 V240 M288 204 V240 M308 204 V240" stroke="#C5BEB0" stroke-width="2.5"/>
+</svg>

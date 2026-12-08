@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#F4F5F2"/>
+  <ellipse cx="200" cy="340" rx="110" ry="16" fill="#E3E6DF"/>
+  <!-- Cropped Knit Cardigan Silhouette -->
+  <path d="M135 88 C155 76, 245 76, 265 88 L338 148 L312 204 L276 176 L276 308 C276 315, 270 320, 263 320 L137 320 C130 320, 124 315, 124 308 L124 176 L88 204 L62 148 Z" fill="#9BB894" stroke="#7A9A73" stroke-width="3" stroke-linejoin="round"/>
+  <!-- V-Neck Opening & Ribbed Placket -->
+  <path d="M158 84 L200 176 L242 84" fill="#F4F5F2" stroke="#7A9A73" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M200 176 L200 320" stroke="#7A9A73" stroke-width="3"/>
+  <!-- Ribbed Hem & Cuffs -->
+  <rect x="124" y="294" width="152" height="26" rx="4" fill="#8EAD87" stroke="#7A9A73" stroke-width="2.5"/>
+  <path d="M68 158 L95 194 L88 204 L62 148 Z" fill="#8EAD87"/>
+  <path d="M332 158 L305 194 L312 204 L338 148 Z" fill="#8EAD87"/>
+  <!-- Natural Wood Buttons -->
+  <circle cx="200" cy="196" r="6" fill="#8B684C" stroke="#6E5038" stroke-width="1.5"/>
+  <circle cx="200" cy="232" r="6" fill="#8B684C" stroke="#6E5038" stroke-width="1.5"/>
+  <circle cx="200" cy="268" r="6" fill="#8B684C" stroke="#6E5038" stroke-width="1.5"/>
+  <circle cx="200" cy="304" r="6" fill="#8B684C" stroke="#6E5038" stroke-width="1.5"/>
+  <!-- Patch Pockets -->
+  <rect x="142" y="228" width="38" height="44" rx="6" fill="#93B08C" stroke="#7A9A73" stroke-width="2"/>
+  <rect x="220" y="228" width="38" height="44" rx="6" fill="#93B08C" stroke="#7A9A73" stroke-width="2"/>
+</svg>

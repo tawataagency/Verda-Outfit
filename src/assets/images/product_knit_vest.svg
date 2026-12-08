@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#F4F5F2"/>
+  <ellipse cx="200" cy="342" rx="92" ry="14" fill="#E3E6DF"/>
+  <!-- Sleeveless Knit Vest -->
+  <path d="M132 82 L162 82 L200 162 L238 82 L268 82 C264 136, 278 176, 294 196 L284 316 C284 323, 278 328, 271 328 L129 328 C122 328, 116 323, 116 316 L106 196 C122 176, 136 136, 132 82 Z" fill="#C9A88C" stroke="#A68264" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Cable Knit Texture Lines -->
+  <path d="M156 150 V296 M200 176 V296 M244 150 V296" stroke="#B79477" stroke-width="3" stroke-dasharray="10 6" stroke-linecap="round"/>
+  <!-- Ribbed V-Neck Trim -->
+  <path d="M162 82 L200 162 L238 82" stroke="#A68264" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Ribbed Hem -->
+  <rect x="116" y="302" width="168" height="26" rx="4" fill="#BD9B7F" stroke="#A68264" stroke-width="2.5"/>
+</svg>
